@@ -1,5 +1,5 @@
-cryptography
+cryptography>=41.0.0
+python-dotenv>=1.0.0
 PyMySQL
-python-dotenv
 pydantic
 rich
